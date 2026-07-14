@@ -1,0 +1,8 @@
+.env
+images/
+__pycache__/
+.venv/
+myenv/
+*.png
+*.jpg
+*.jpeg
